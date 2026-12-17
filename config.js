@@ -8,8 +8,8 @@ window.RAWQAN_CONFIG = {
   API_URL: "https://script.google.com/macros/s/AKfycbxQhgezPzA4tpsy9H19hd_Ii-2TY_asTULlEFi811HzbXDcywT_A80kYkdfqONG0caTXQ/exec",
 
   // رقم WhatsApp بصيغة دولية بدون + أو مسافات، مثال: 2010XXXXXXXX. فاضي = زرار واتساب يختفي.
-  WHATSAPP_NUMBER: "",
-  PHONE_DISPLAY: "",
+  WHATSAPP_NUMBER: "201065381919",
+  PHONE_DISPLAY: "0106 538 1919",
 
   SERVICE_AREA: "مدينة قنا وقنا الجديدة",
 
