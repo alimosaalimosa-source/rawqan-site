@@ -84,7 +84,7 @@
   function readWindows() {
     return $$(".win-row", rowsBox).map(function (r) {
       var w = toNum(r.querySelector("[name=w]").value), h = toNum(r.querySelector("[name=h]").value);
-      var fits = !(KM.width && KM.height) ? true : (w <= KM.width && h <= KM.height);
+      var fits = !(KM.width && KM.height) ? true : ((w <= KM.width && h <= KM.height) || (w <= KM.height && h <= KM.width));
       return { el: r, width: w, height: h, frame: r.querySelector("[name=frame]").value, room: r.querySelector("[name=room]").value, fits: fits };
     });
   }
